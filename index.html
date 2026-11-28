@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCRAP — descarga</title>
+<meta name="description" content="SCRAP: un astronauta perdido en una galaxia que no entiende. Versión de prueba para Windows.">
+<meta property="og:title" content="SCRAP">
+<meta property="og:description" content="Año 2533. Nadie contesta. Versión de prueba para Windows.">
+<meta property="og:image" content="img/menu.png">
+<style>
+  :root { --bg:#05070b; --fg:#c9ccd1; --dim:#7b8189; --verde:#6fe0a0; --ambar:#ff9d33; --rojo:#d9402e; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"Courier New",ui-monospace,monospace; line-height:1.65; }
+  body::before { content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,#0000 0 2px,#0000000d 2px 4px); z-index:10; }
+  header { min-height:100vh; display:grid; place-items:center; text-align:center; padding:40px 20px; background:linear-gradient(#05070bcc,#05070b),url(img/menu.png) center/cover; position:relative; overflow:hidden; }
+  header::after { content:""; position:absolute; inset:0; background:radial-gradient(circle,#0000 30%,#000 100%); }
+  .hero { position:relative; z-index:2; max-width:760px; }
+  h1 { font-size:clamp(4rem,16vw,9rem); margin:0; letter-spacing:.06em; color:#d4d6d9; text-shadow:5px 4px 0 #8c2414aa; animation:fallo 7s infinite; }
+  @keyframes fallo { 0%,96%,100% { opacity:1; transform:none; } 97% { opacity:.3; transform:translateX(-4px); } 98% { opacity:.9; transform:translateX(5px); } }
+  .sub { color:var(--verde); font-size:clamp(1rem,3.5vw,1.5rem); margin:.4rem 0 2.6rem; }
+  .sub::after { content:"_"; animation:cursor 1s steps(1) infinite; }
+  @keyframes cursor { 50% { opacity:0; } }
+  a.btn { display:inline-block; border:2px solid var(--verde); color:var(--verde); font-size:1.3rem; padding:16px 38px; text-decoration:none; text-transform:uppercase; letter-spacing:.12em; background:#0b1410; transition:.15s; box-shadow:0 0 24px #6fe0a022; }
+  a.btn:hover { background:var(--verde); color:#04120a; box-shadow:0 0 36px #6fe0a066; }
+  .meta { color:var(--dim); font-size:.9rem; margin-top:14px; }
+  main { max-width:900px; margin:0 auto; padding:70px 22px 40px; }
+  h2 { color:var(--ambar); font-size:1.3rem; letter-spacing:.14em; text-transform:uppercase; margin:56px 0 14px; }
+  h2::before { content:"> "; color:var(--dim); }
+  p { margin:0 0 14px; }
+  .galeria { display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); margin-top:20px; }
+  .galeria figure { margin:0; border:1px solid #ffffff18; background:#0a0d12; }
+  .galeria img { width:100%; display:block; }
+  .galeria figcaption { padding:8px 12px; color:var(--dim); font-size:.85rem; }
+  ol, ul { background:#ffffff08; border:1px solid #ffffff12; padding:18px 18px 18px 42px; }
+  li { margin:4px 0; }
+  b { color:#e8eaed; }
+  kbd { border:1px solid #ffffff30; border-bottom-width:3px; padding:0 7px; background:#11151b; color:var(--verde); }
+  .aviso { border-left:3px solid var(--rojo); background:#d9402e12; padding:12px 16px; color:#e0b8b0; }
+  footer { text-align:center; color:var(--dim); font-size:.85rem; padding:30px 20px 60px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <h1>SCRAP</h1>
+    <p class="sub">AÑO 2533. NADIE CONTESTA.</p>
+    <a class="btn" href="https://github.com/cabezakubo/scrap-descarga/releases/latest/download/SCRAP-windows.zip">Descargar para Windows</a>
+    <div class="meta">SCRAP-windows.zip · 40 MB · Windows 10/11 · versión de prueba 0.2.0</div>
+  </div>
+</header>
+
+<main>
+  <h2>De qué va</h2>
+  <p>Eres un astronauta perdido en una galaxia que no entiende. Nadie te explica qué ha pasado: ni quién eras, ni por qué sigues aquí. Vas a tener que averiguarlo tú, pieza a pieza.</p>
+  <p>Sales de tu refugio en una nave destartalada, te acoplas a estaciones, naves varadas y planetas muertos, y bajas a explorarlos <b>a oscuras</b>, con una linterna, el oxígeno contado y algo ahí dentro que no quiere que estés. Recoges <b>chatarra</b>, la vendes y mejoras tu equipo para llegar un poco más lejos la próxima vez.</p>
+  <p>Si mueres, pierdes lo que llevabas encima. La mayoría de las cosas ahí fuera son demasiado fuertes para enfrentarlas: mejor evitarlas.</p>
+
+  <div class="galeria">
+    <figure><img src="img/menu.png" alt="Menú principal" loading="lazy"><figcaption>Menú principal</figcaption></figure>
+    <figure><img src="img/cabina.png" alt="Cabina de la nave" loading="lazy"><figcaption>La cabina de la nave</figcaption></figure>
+    <figure><img src="img/expedicion.png" alt="Explorando a oscuras" loading="lazy"><figcaption>Explorando una estación a oscuras</figcaption></figure>
+  </div>
+
+  <h2>Cómo instalarlo</h2>
+  <ol>
+    <li>Descarga el <b>.zip</b> y descomprímelo (clic derecho → <b>Extraer todo</b>).</li>
+    <li>Abre <b>SCRAP.exe</b>. No hace falta instalar nada.</li>
+  </ol>
+  <p class="aviso" style="margin-top:14px">Si Windows dice «Windows protegió su PC», pulsa <b>Más información → Ejecutar de todas formas</b>. Sale porque el juego no está firmado.</p>
+
+  <h2>Controles</h2>
+  <ul>
+    <li><b>Astronauta:</b> <kbd>A</kbd> <kbd>D</kbd> moverse · <kbd>Espacio</kbd> saltar · <kbd>E</kbd> interactuar y recoger · clic izquierdo usar herramienta · <kbd>1</kbd>–<kbd>6</kbd> equipar · <kbd>Esc</kbd> pausa</li>
+    <li><b>Linterna:</b> apunta hacia donde tengas el ratón.</li>
+    <li><b>Nave:</b> <kbd>A</kbd> <kbd>D</kbd> <kbd>W</kbd> <kbd>S</kbd> orientar · <kbd>Espacio</kbd> propulsión · <kbd>Mayús</kbd> frenar · <kbd>R</kbd> volver al refugio · <kbd>E</kbd> acoplar</li>
+  </ul>
+
+  <h2>Antes de jugar</h2>
+  <p>Es una <b>versión de prueba</b>: hay cosas a medias, sonidos provisionales y algún fallo. Si encuentras uno, cuéntamelo. Se juega mejor <b>con auriculares y con la luz apagada</b>.</p>
+</main>
+<footer>SCRAP · versión de prueba 0.2.0</footer>
+</body>
+</html>
